@@ -9,6 +9,6 @@ The data region is based on Puerto Rico. It contains:
 Data files in different formats:
 * [Individual Shapefiles](https://portal.opengeospatial.org/files/?artifact_id=77621)
 * Composite ArcGIS [File Geodatabase](https://portal.opengeospatial.org/files/?artifact_id=77662) with original attributes. It contains [features classes holding feature subtypes](File--Geodatabase-Feature-Classes) 
-* [File Geodatabase](https://portal.opengeospatial.org/files/?artifact_id=77655) following the GGDM Model
+* [Geodatabase File](https://portal.opengeospatial.org/files/?artifact_id=77655) following the GGDM Model
 * [Geopackage File](https://portal.opengeospatial.org/files/?artifact_id=77662) following the GGDM Model
 * [JSON File](https://portal.opengeospatial.org/files/?artifact_id=77654) following the GGDM Model
