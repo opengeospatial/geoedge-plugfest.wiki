@@ -1,5 +1,5 @@
 
-[Sentinel 2A MSI ](https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/overview) data are used to produce the raster products for the Geospatial to the Edge Plugfest.  The true color composites (red, green, blue) from the orthorectified Level-lC products will be used to generate map data for WMS, WMTS, and GeoPackage.
+[Sentinel 2A MSI](https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/overview) data are used to produce the raster products for the Geospatial to the Edge Plugfest.  The true color composites (red, green, blue) from the orthorectified Level-lC products will be used to generate map data for WMS, WMTS, and GeoPackage.
 
 These data are freely available through the Copernicus Open Access Hub (registration required) or the API Hub.
 https://scihub.copernicus.eu/
