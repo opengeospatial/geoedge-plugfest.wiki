@@ -6,6 +6,6 @@ The data region is based on Puerto Rico. It contains:
 * US Maritime data for maritime limits restricted to Puerto Rico area.
 * US Census Bureau coastlines restricted to land/water boundaries for the Puerto Rico area.
 
-Formats:
+Data files in different formats:
 * [Individual Shapefiles](https://portal.opengeospatial.org/files/?artifact_id=77621)
-* [Composite ArcGIS File Geodatabase with features classes holding feature subtypes](https://portal.opengeospatial.org/files/?artifact_id=77662)
+* Composite ArcGIS [File Geodatabase](https://portal.opengeospatial.org/files/?artifact_id=77662) with [features classes holding feature subtypes](File--Geodatabase-Feature-Classes). 
