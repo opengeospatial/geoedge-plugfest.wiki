@@ -1,4 +1,4 @@
-Features contain in the Puerto Rico files
+These features are contain in the [Puerto Rico data files](Vector-Data) used for the Plugfest:
 
 * ADMINISTRATIVE_SUBDIVISION_S
 * BUILDING_P
