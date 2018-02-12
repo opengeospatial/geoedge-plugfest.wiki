@@ -1,36 +1,36 @@
-The Puerto Rico File Geodatabase contains the following features:
+Features contain in the Puerto Rico files
 
-* Feature Class or Table Name     Feature Subtype
-* AeronauticPnt   HELIPORT_P  
-* AeronauticPnt   LAND_AERODROME_P 
-* AeronauticPnt   WATER_AERODROME_P 
-* AeronauticSrf   RUNWAY_S 
-* BoundarySrfExt  ADMINISTRATIVE_SUBDIVISION_S (new  This holds the county borders)
-* CultureSrf      CEMETERY_S 
-* CultureSrf      CONSERVATION_AREA_S 
-* CultureSrf      PARK_S 
-* HydrographyCrv  DAM_C
-* HydrographyCrvExt       MARITIME_LIMIT_C 
-* HydrographyCrvExt       REEF_C
-* HydrographyCrv  RIVER_C
-* HydrographyPnt  GAUGING_STATION_P
-* HydrographyPnt  WATER_WELL_P
-* HydrographySrf  DAM_S
-* HydrographySrf  INLAND_WATERBODY_S
-* HydrographySrf  RIVER_S
-* MetadataSrf     ENTITY_COLLECTION_METADATA_S
-* MilitarySrf     MILITARY_INSTALLATION_S 
-* PhysiographyCrv LAND_WATER_BOUNDARY_C  PhysiographyPnt ROCK_FORMATION_P
-* PhysiographySrfExt      FORESHORE_S
-* PhysiographySrf SOIL_SURFACE_REGION_S
-* PortHarbourPntExt       ANCHORAGE_P 
-* PortHarbourPnt  PORT_P 
-* ResourceSrf     DATASET_S
-* SettlementPnt   BUILT_UP_AREA_P
-* StructurePnt    BUILDING_P 
-* TransportationGroundCrv ROAD_C
-* TransportationGroundCrv TRAIL_C
-* TransportationGroundCrv TUNNEL_C
-* TransportationWaterSrf  NAVIGABLE_CANAL_S
-* UtilityInfrastructureCrv        PIPELINE_C
-* VegetationSrf   FOREST_S 
+* ADMINISTRATIVE_SUBDIVISION_S
+* BUILDING_P
+* BUILT_UP_AREA_P
+* CEMETERY_S
+* CONSERVATION_AREA_S
+* DAM_C
+* DAM_S
+* DATASET_S
+* DOLPHIN_P
+* ENTITY_COLLECTION_METADATA_S
+* FORESHORE_S
+* FOREST_S
+* GAUGING_STATION_P
+* HELIPORT_P
+* INLAND_WATERBODY_S
+* LAND_AERODROME_P
+* LAND_WATER_BOUNDARY_C
+* MARITIME_LIMIT_C
+* MILITARY_INSTALLATION_S
+* NAVIGABLE_CANAL_S
+* PARK_S
+* PIPELINE_C
+* PORT_P
+* REEF_C
+* RIVER_C
+* RIVER_S
+* ROAD_C
+* ROCK_FORMATION_P
+* RUNWAY_S
+* SOIL_SURFACE_REGION_S
+* TRAIL_C
+* TUNNEL_C
+* WATER_AERODROME_P
+* WATER_WELL_P
