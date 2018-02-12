@@ -1,11 +1,12 @@
 ## Introduction
-[Sentinel 2A MSI](https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/overview) data are to be used to produce the raster products for the Plugfest. The true color composites (red, green, blue) from the orthorectified Level-lC products will be used to generate map data for WMS, WMTS, and GeoPackage files.
+The European Space Agency (ESA) within the Global Monitoring for Environment and Security (GMES) programme developed the [Sentinel 2 mission](http://www.esa.int/About_Us/ESA_Publications/ESA_Publications_Monographs/ESA_SP-1322_2_Sentinel_2).
+The data produced by the [Sentinel 2A Multispectral Instrument (MSI)](https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/overview) are to be used to create the raster products for the Plugfest. The true color composites (red, green, blue) from the orthorectified Level-lC products will be used to generate map data for WMS, WMTS, and GeoPackage files.
 
 ## Data download
 
 The Sentinel data are freely available through the [Copernicus Open Access Hub](https://scihub.copernicus.eu). Registration is required and it is recommended to use the API to access the data.
 
-The Table below lists the Product ID's from the Sentinal 2A mission to be used by the data providers of the plugfest. From each image set, the `*TCI.jp2` image should be used to create the output products. Participants can use the [Copernicus Hub recommend API script](https://scihub.copernicus.eu/twiki/do/view/SciHubUserGuide/5APIsAndBatchScripting#Download_full_product_from_its_U) to download each dataset.
+The Table below lists the subset Product ID's from the Sentinal 2A mission to be used by the data providers of the plugfest. From each image set, the `*TCI.jp2` image should be used to create the output products. Participants can use the [Copernicus Hub recommend API script](https://scihub.copernicus.eu/twiki/do/view/SciHubUserGuide/5APIsAndBatchScripting#Download_full_product_from_its_U) to download each dataset.
 
 
 |Product ID| Unique ID (API access)|
