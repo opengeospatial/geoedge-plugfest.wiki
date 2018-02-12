@@ -2,16 +2,15 @@ Vector data to be used in the plugfest is based on the Ground-Warfighter Geospat
 
 The Entity Catalog, available as an [Excel File](https://portal.opengeospatial.org/files/?artifact_id=77705), provides information about the features names and enumeration values.
 
-The data region is based on Puerto Rico. It contains:
+**The data region is based on Puerto Rico. The datasets contain the following layers:**
 * USGS Puerto Rico data for roads and trails, airports, rivers, selected buildings, built-up areas, and some surface areas including runways, counties, a forest, cemeteries and conservation areas.
 * US Transportation Data from which Heliport and Water Aerodrome points pulled from airport data; ports and anchorages pulled from port data. 
-
 * US Maritime data for maritime limits restricted to Puerto Rico area.
 * US Census Bureau coastlines restricted to land/water boundaries for the Puerto Rico area.
 
-Note: The data files only provide a subset of the NSG recommended features. The list is [here](File--Geodatabase-Feature-Classes).
+**The complete list of features is available [here](File--Geodatabase-Feature-Classes)**. Note that the data files only provide a subset of the NSG recommended features. 
 
-Data files in different formats following the GGDM 3.0 model are as follows:
+**Data files in different formats following the GGDM 3.0 model are as follows:**
 
 * GML 
 * Composite ArcGIS (10.1+) [File Geodatabase](https://portal.opengeospatial.org/files/?artifact_id=77655) in flattened mode with feature datasets and [features classes](File--Geodatabase-Feature-Classes) with no subtypes. 
