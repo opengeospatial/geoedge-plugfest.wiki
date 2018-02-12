@@ -13,5 +13,6 @@ Note: The data files only provide a subset of the NSG recommended features. The 
 
 Data files in different formats following the GGDM 3.0 model are as follows:
 
+* GML 
 * Composite ArcGIS (10.1+) [File Geodatabase](https://portal.opengeospatial.org/files/?artifact_id=77655) in flattened mode with feature datasets and [features classes](File--Geodatabase-Feature-Classes) with no subtypes. 
-* [JSON File](https://portal.opengeospatial.org/files/?artifact_id=77654) 
+* [JSON File](https://portal.opengeospatial.org/files/?artifact_id=77717) 
