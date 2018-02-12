@@ -1,12 +1,12 @@
+## Introduction
+[Sentinel 2A MSI](https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/overview) data are to be used to produce the raster products for the Plugfest. The true color composites (red, green, blue) from the orthorectified Level-lC products will be used to generate map data for WMS, WMTS, and GeoPackage files.
 
-[Sentinel 2A MSI](https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/overview) data are used to produce the raster products for the Geospatial to the Edge Plugfest.  The true color composites (red, green, blue) from the orthorectified Level-lC products will be used to generate map data for WMS, WMTS, and GeoPackage.
+## Data download
 
-These data are freely available through the Copernicus Open Access Hub (registration required) or the API Hub.
-https://scihub.copernicus.eu/
+The Sentinel data are freely available through the (Copernicus Open Access Hub)[https://scihub.copernicus.eu]. Registration is required and the it is recommend to use the API to access the data.
 
-The Table below lists the Product ID's from the Sentinal 2A mission to collect for data provider participation. From each image set, the `*TCI.jp2` image will be will be used to create the output products.
+The Table below lists the Product ID's from the Sentinal 2A mission to be used by the data providers of the plugfest. From each image set, the `*TCI.jp2` image should be used to create the output products. Participants can use the (Copernicus Hub recommend API script) [https://scihub.copernicus.eu/twiki/do/view/SciHubUserGuide/5APIsAndBatchScripting#Download_full_product_from_its_U] to download each dataset.
 
-Use the syntax in the link below to download data through API access: https://scihub.copernicus.eu/twiki/do/view/SciHubUserGuide/5APIsAndBatchScripting#Download_full_product_from_its_U
 
 |Product ID| Unique ID (API access)|
 |----------|-----------------------|
