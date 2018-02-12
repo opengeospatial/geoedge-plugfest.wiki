@@ -13,7 +13,7 @@ The Entity Catalog, available as an [Excel File](https://portal.opengeospatial.o
 **Data is available in the following formats:**
 
 * [GML](https://portal.opengeospatial.org/files/?artifact_id=77716) 
-* Composite ArcGIS (10.1+) [File Geodatabase](https://portal.opengeospatial.org/files/?artifact_id=77655) in flattened mode with feature datasets and [features classes](File--Geodatabase-Feature-Classes) with no subtypes. 
+* Composite ArcGIS (10.1+) [File Geodatabase](https://portal.opengeospatial.org/files/?artifact_id=77715) in flattened mode with feature datasets and [features classes](File--Geodatabase-Feature-Classes) with no subtypes. 
 * [JSON](https://portal.opengeospatial.org/files/?artifact_id=77717) 
 * [GeoJSON](https://portal.opengeospatial.org/files/?artifact_id=77718)
 * [CSV](https://portal.opengeospatial.org/files/?artifact_id=77719)
