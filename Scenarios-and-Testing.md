@@ -18,7 +18,7 @@ For Data and Service providers there are 2 ways to use the OGC Validation tools:
       * NSG GeoPackage
       * NSG WFS 2.0 Profile
       * NSG WMTS 1.0 Profile
-      * DGIWG Web Map Service (DGIWG WMS)
+      * NSG Web Map Service (NSG WMS)
 
 **Option 2**: Locally install the OGC validation tools using [Docker](https://github.com/opengeospatial/teamengine-docker).  
 
