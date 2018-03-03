@@ -29,6 +29,6 @@ For Data and Service providers there are 2 ways to use the OGC Validation tools:
 ## Data Users 
 Clients should perform the scenario tests available in the the scenarios spreadsheet adhering with these guidelines:
    * One file should be provide for each server of data sources that is being tested.
-   * Clients will have one week to perform all tests
+   * Clients will have one week to perform all tests.
    * If any issues are encountered while testing they should be logged directly in the [GitHub Wiki](https://github.com/opengeospatial/geoedge-plugfest/wiki)
  
