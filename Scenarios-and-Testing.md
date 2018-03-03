@@ -12,7 +12,7 @@ The *clients* will perform a series of queries expressed in the scenarios spread
 ### Using OGC Validation Tools
 For Data and Service providers there are 2 ways to use the OGC Validation tools:
 
-**Option 1**. Using the OGC Beta Validation Portal. 
+**Option 1**: Using the OGC Beta Validation Portal. 
    * Go to the [OGC Validation Web Site](http://cite.opengeospatial.org/te2/)
    * Select the tests you want to run.
       * NSG GeoPackage
