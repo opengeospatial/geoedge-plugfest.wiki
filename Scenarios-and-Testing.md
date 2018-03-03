@@ -31,4 +31,19 @@ Clients should perform the scenario tests available in the the scenarios spreads
    * One file should be provide for each server of data sources that is being tested.
    * Clients will have one week to perform all tests.
    * If any issues are encountered while testing they should be logged directly in the [GitHub Wiki](https://github.com/opengeospatial/geoedge-plugfest/wiki)
+
+## Schedule
+
+* March 6, 2018	Participants Kickoff (pre-sprint clarification open to registered participants)
+* March 30, 2018	Update Scenearios
+* April 16, 2018	Provide Data and Servers information
+* April 20, 2018	Data and Servers Ready for Sprint 1
+* April 23 - 27, 2018	Sprint 1
+* May 25, 2018	Interim call
+* June 22, 2018	Interim call
+* July 16, 2018	Provide Data and Servers information
+* July 20, 2018	Data and Servers Ready for Sprint 2
+* July 23 - 27, 2018	Sprint 2
+* Aug 31, 2018	Report Submitted (for OGC TC for public release approval)
+
  
