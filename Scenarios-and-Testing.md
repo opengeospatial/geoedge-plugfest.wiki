@@ -9,6 +9,8 @@ The *clients* will perform a series of queries expressed in the scenarios spread
 
 ## Data and Service Providers
 
+**Data and servers provided by the participants must be available by April 20, 2018**
+
 ### Using OGC Validation Tools
 For Data and Service providers there are 2 ways to use the OGC Validation tools:
 
@@ -27,6 +29,12 @@ For Data and Service providers there are 2 ways to use the OGC Validation tools:
 * Once the data and serves are ready, the Data and Servers links should be send to Luis Bermudez who will post the information to the wiki keeping the originators anonymous.
 
 ## Data Users 
+
+* Data users will be provided with URLs of data and services by April 20.  
+* The test is to be performed in the week of April 23-27. 
+* The scenarios spreadsheets should be provided by April 27.
+
+
 Data Users should do the following:
 
 1. Download the [scenarios spreadsheet](https://portal.opengeospatial.org/files/?artifact_id=77887)
@@ -38,16 +46,16 @@ Data Users should do the following:
 
 ## Schedule
 
-* March 6, 2018	- Participants Kickoff (pre-sprint clarification open to registered participants)
-* March 30, 2018 - Update Scenarios
-* April 16, 2018 - Provide Data and Servers information
-* April 20, 2018 - Data and Servers Ready for Sprint 1
+* March 6, 2018	- Participants kickoff (pre-sprint clarification open to registered participants)
+* March 30, 2018 - Update scenarios
+* April 16, 2018 - Provide data and servers information
+* April 20, 2018 - Data and servers ready for Sprint 1
 * April 23 - 27, 2018 - Sprint 1
 * May 25, 2018 - Interim call
 * June 22, 2018 - Interim call
-* July 16, 2018 - Provide Data and Servers information
-* July 20, 2018 - Data and Servers Ready for Sprint 2
+* July 16, 2018 - Provide data and servers information
+* July 20, 2018 - Data and servers ready for Sprint 2
 * July 23 - 27, 2018 - Sprint 2
-* Aug 31, 2018 - Report Submitted (for OGC TC for public release approval)
+* Aug 31, 2018 - Report submitted (for OGC TC for public release approval)
 
  
