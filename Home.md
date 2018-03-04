@@ -1,8 +1,6 @@
 **Geospatial to the Edge Interoperability Plugfest Wiki**
 
-More information about this project can be found in the [OGC Website](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest).
-
-This wiki will provide information about the data and scenarios to be used by the participants in the plugfest.
+This wiki will provide information about the data and scenarios to be used by the participants in the plugfest. More information about this project can be found in the [OGC Website](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest).
 
 The list of participants is available as a [Matrix of data providers and clients](https://portal.opengeospatial.org/files/?artifact_id=77888)
 
