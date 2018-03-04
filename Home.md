@@ -2,7 +2,7 @@
 
 This wiki will provide information about the data and scenarios to be used by the participants in the plugfest. More information about this project can be found in the [OGC Website](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest).
 
-The list of participants is available as a [Matrix of data providers and clients](https://portal.opengeospatial.org/files/?artifact_id=77888)
+The list of participants is available as a [matrix of data providers and clients](https://portal.opengeospatial.org/files/?artifact_id=77888).
 
 The scenarios are detailed in a spreadsheet [here](https://portal.opengeospatial.org/files/?artifact_id=77887).
 
