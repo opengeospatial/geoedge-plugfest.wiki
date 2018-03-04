@@ -34,16 +34,16 @@ Clients should perform the scenario tests available in the the scenarios spreads
 
 ## Schedule
 
-* March 6, 2018	Participants Kickoff (pre-sprint clarification open to registered participants)
-* March 30, 2018	Update Scenearios
-* April 16, 2018	Provide Data and Servers information
-* April 20, 2018	Data and Servers Ready for Sprint 1
-* April 23 - 27, 2018	Sprint 1
-* May 25, 2018	Interim call
-* June 22, 2018	Interim call
-* July 16, 2018	Provide Data and Servers information
-* July 20, 2018	Data and Servers Ready for Sprint 2
-* July 23 - 27, 2018	Sprint 2
-* Aug 31, 2018	Report Submitted (for OGC TC for public release approval)
+* March 6, 2018	- Participants Kickoff (pre-sprint clarification open to registered participants)
+* March 30, 2018 - Update Scenarios
+* April 16, 2018 - Provide Data and Servers information
+* April 20, 2018 - Data and Servers Ready for Sprint 1
+* April 23 - 27, 2018 - Sprint 1
+* May 25, 2018 - Interim call
+* June 22, 2018 - Interim call
+* July 16, 2018 - Provide Data and Servers information
+* July 20, 2018 - Data and Servers Ready for Sprint 2
+* July 23 - 27, 2018 - Sprint 2
+* Aug 31, 2018 - Report Submitted (for OGC TC for public release approval)
 
  
