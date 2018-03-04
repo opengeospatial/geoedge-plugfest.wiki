@@ -1,4 +1,4 @@
-Welcome to the **Geospatial to the Edge Interoperability Plugfest** wiki!
+**Geospatial to the Edge Interoperability Plugfest Wiki**
 
 More information about this project can be found in the [OGC Website](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest).
 
