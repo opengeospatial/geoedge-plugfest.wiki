@@ -4,7 +4,7 @@ More information about this project can be found in the [OGC Website](http://www
 
 This wiki will provide information about the data and scenarios to be used by the participants in the plugfest.
 
-The list of participants is available as a [Matrix of dat providers and clients](https://portal.opengeospatial.org/files/?artifact_id=77888)
+The list of participants is available as a [Matrix of data providers and clients](https://portal.opengeospatial.org/files/?artifact_id=77888)
 
 The scenarios are detailed in a spreadsheet [here](https://portal.opengeospatial.org/files/?artifact_id=77887).
 
