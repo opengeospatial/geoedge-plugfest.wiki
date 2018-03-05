@@ -21,4 +21,4 @@ The Table below lists the subset Product ID's from the Sentinal 2A mission to be
 After setting up an account, the  unique id can be plug in the URL string to form the link for download. For example:
 https://scihub.copernicus.eu/dhus/odata/v1/Products('a6a9d67d-fbd5-47be-b5c7-92d680b5028b')/$value
 
-After downloading the data it is expected that the participants will be responsible for the merge and tiling of this imagery data as per the NSG specifications for raster data.
+After downloading the data it is expected that the participants will be responsible for the merge and tiling of this imagery data as per the [NSG specifications for raster data](Profiles).
