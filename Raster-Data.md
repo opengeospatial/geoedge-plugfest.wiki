@@ -17,3 +17,8 @@ The Table below lists the subset Product ID's from the Sentinal 2A mission to be
 |S2B_MSIL1C_20171209T150709_N0206_R082_T19QHA_20171209T195400|87f334c4-1993-409a-bd46-79a58a8ba243|
 |S2B_MSIL1C_20171209T150709_N0206_R082_T19QHV_20171209T195400|96c5aee0-68d9-4c11-8182-e78b8adca7c1|
 |S2A_MSIL1C_20161219T150712_N0204_R082_T19QFV_20161219T150714|31d6900f-3164-4243-84f8-84d39982a4fe|
+
+After setting up an account, the  unique id can be plug in the URL string to form the link for download. For example:
+https://scihub.copernicus.eu/dhus/odata/v1/Products('a6a9d67d-fbd5-47be-b5c7-92d680b5028b')/$value
+
+After downloading the data it is expected that the participants will be responsible for the merge and tiling of this imagery data as per the NSG specifications for raster data.
