@@ -9,7 +9,7 @@ The *clients* will perform a series of queries expressed in the scenarios spread
 
 ## Data and Service Providers
 
-**Data and servers provided by the participants must be available by April 20, 2018**
+**Data and servers provided by the participants must be available by April 16, 2018**
 
 ### Using OGC Validation Tools
 For Data and Service providers there are 2 ways to use the OGC Validation tools:
