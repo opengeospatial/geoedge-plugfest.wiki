@@ -48,7 +48,7 @@ Data Users should do the following:
 
 * March 6, 2018	- Participants kickoff (pre-sprint clarification open to registered participants)
 * March 30, 2018 - Update scenarios
-* April 16, 2018 - Provide data and servers information
+* **April 16, 2018 - Provide data and servers information**
 * April 20, 2018 - Data and servers ready for Sprint 1
 * April 23 - 27, 2018 - Sprint 1
 * May 25, 2018 - Interim call
