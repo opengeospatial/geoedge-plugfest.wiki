@@ -45,18 +45,5 @@ Data Users should do the following:
    * If any issues are encountered while testing they should be logged directly in the [GitHub Wiki](https://github.com/opengeospatial/geoedge-plugfest/wiki)
    * Convention for the file: _**organizaiontName-sourceX**_
 
-## Schedule
-
-* March 6, 2018	- Participants kickoff (pre-sprint clarification open to registered participants)
-* March 30, 2018 - Update scenarios
-* **April 16, 2018 - Information about Data and Servers is provided to OGC**
-* April 20, 2018 - Data and Servers ready for Sprint 1 - OGC will provide the links
-* April 23 - 27, 2018 - Sprint 1 (Clients testing and documenting the scenario/criteria spreadsheets)
-* May 25, 2018 - Interim call
-* June 22, 2018 - Interim call
-* July 16, 2018 - Information about Data and Servers is provided to OGC**
-* July 20, 2018 - Data and Servers ready for Sprint 2 - OGC will provide the links
-* July 23 - 27, 2018 - Sprint 2 (Clients testing and documenting the scenario/criteria spreadsheets)
-* Aug 31, 2018 - Report submitted (for OGC TC for public release approval)
 
  
