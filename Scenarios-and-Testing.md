@@ -1,11 +1,5 @@
 ## Overview
-The plugfest provides a set of scenarios to ensure that clients and servers are able to communicate properly. 
-
-*Data and Service providers* are expected to:
-* Pass the validation test
-* Provide data following the guidelines of the wiki
-
-The *clients* will perform a series of queries expressed in the scenarios spreadsheets. 
+The plugfest provides a set of scenarios to ensure that clients and servers are able to communicate properly. The overall [schedule](Schedule) summarizes the sprints and when data providers need to provide the data. 
 
 ## Data and Service Providers
 
