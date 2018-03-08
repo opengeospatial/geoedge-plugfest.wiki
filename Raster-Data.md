@@ -4,9 +4,9 @@ The data produced by the [Sentinel 2A Multispectral Instrument (MSI)](https://ea
 
 ## Data download
 
-The Sentinel data are freely available through the [Copernicus Open Access Hub](https://scihub.copernicus.eu). Registration is required and it is recommended to use the API to access the data.
+The Sentinel data are freely available through the [Copernicus Open Access Hub](https://scihub.copernicus.eu). The data to be used in the plugfest corresponds to the region of Puerto Rico and the True Color Image (TCI).
 
-The Table below lists the subset Product ID's from the Sentinal 2A mission to be used by the data providers of the plugfest. From each image set, the `*TCI.jp2` image should be used to create the output products. Participants can use the [Copernicus Hub recommend API script](https://scihub.copernicus.eu/twiki/do/view/SciHubUserGuide/5APIsAndBatchScripting#Download_full_product_from_its_U) to download each dataset.
+The Table below lists the subset Product ID's from the Sentinal 2A mission to be used by the data providers of the plugfest. From each image set, the `*TCI.jp2` image should be used to create the output products. Participants can use the [Copernicus Hub recommend API script](https://scihub.copernicus.eu/twiki/do/view/SciHubUserGuide/5APIsAndBatchScripting#Download_full_product_from_its_U) to download each dataset. Registration is required and it is recommended to use the API to access the data.
 
 
 |Product ID| Unique ID (API access)|
