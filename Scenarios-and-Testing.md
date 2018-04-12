@@ -9,18 +9,8 @@ The plugfest provides a set of scenarios to ensure that clients and servers are 
 * Data and Services Providers do not need to provide the scenario (criteria) spreadsheet; however, it is encourage that they so internal testing the guarantees that the scenario tasks can be performed.
 
 ### Using OGC Validation Tools
-For Data and Service providers there are 2 ways to use the OGC Validation tools:
 
-**Option 1**: Using the OGC Beta Validation Portal. 
-   * Go to the [OGC Validation Web Site](http://cite.opengeospatial.org/te2/)
-   * Select the tests you want to run.
-      * NSG GeoPackage
-      * NSG WFS 2.0 Profile
-      * NSG WMTS 1.0 Profile
-      * NSG Web Map Service (NSG WMS)
-
-**Option 2**: Locally install the OGC validation tools using [Docker](https://github.com/opengeospatial/teamengine-docker).  
-
+This issue provides more information: https://github.com/opengeospatial/geoedge-plugfest/issues/3
 
 
 ## Data Users 
