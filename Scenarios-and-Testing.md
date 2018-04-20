@@ -13,21 +13,10 @@ The plugfest provides a set of scenarios to ensure that clients and servers are 
 This issue provides more information: https://github.com/opengeospatial/geoedge-plugfest/issues/3
 
 
-## Data Users 
+## Service and Data Users 
 
-* Data users will be provided with URLs of data and services by April 20.  
-* The test is to be performed in the first Sprint (week of April 23-27). 
-* The scenarios spreadsheets should be provided by April 27 via email to Luis Bermudez.
+Instructions for consumers of data and services are found [here][https://github.com/opengeospatial/geoedge-plugfest/wiki/Instructions-Users]
 
-
-Data Users should do the following:
-
-1. Download the [scenarios spreadsheet](https://portal.opengeospatial.org/files/?artifact_id=77887)
-2. Perform the scenario tests adhering with these guidelines:
-   * One file should be provide for each source (server of data source) that is being tested.
-   * Clients will have one week to perform all tests.
-   * If any issues are encountered while testing they should be logged directly in the [GitHub Wiki](https://github.com/opengeospatial/geoedge-plugfest/wiki)
-   * Convention for the file: _**organizaiontName-sourceX**_
 
 
  
