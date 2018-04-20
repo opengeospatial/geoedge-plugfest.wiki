@@ -10,12 +10,12 @@ The plugfest provides a set of scenarios to ensure that clients and servers are 
 
 ### Using OGC Validation Tools
 
-This issue provides more information: https://github.com/opengeospatial/geoedge-plugfest/issues/3
+This issue provides more information: https://github.com/opengeospatial/geoedge-plugfest/issues/3.
 
 
 ## Service and Data Users 
 
-Instructions for consumers of data and services are found [here](https://github.com/opengeospatial/geoedge-plugfest/wiki/Instructions-Users)
+Instructions for consumers of data and services are found [here](https://github.com/opengeospatial/geoedge-plugfest/wiki/Instructions-Users).
 
 
 
