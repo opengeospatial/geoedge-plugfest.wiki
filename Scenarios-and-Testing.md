@@ -15,7 +15,7 @@ This issue provides more information: https://github.com/opengeospatial/geoedge-
 
 ## Service and Data Users 
 
-Instructions for consumers of data and services are found [here][https://github.com/opengeospatial/geoedge-plugfest/wiki/Instructions-Users]
+Instructions for consumers of data and services are found [here](https://github.com/opengeospatial/geoedge-plugfest/wiki/Instructions-Users)
 
 
 
