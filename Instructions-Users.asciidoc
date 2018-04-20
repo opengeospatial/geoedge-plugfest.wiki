@@ -25,7 +25,7 @@ One file needs to be submitted for every source being tested. Process:
 
 3. *Perform the test and queries in the document.* This includes capturing screenshots and answers to the vector queries.
 
-4. *Submit the documents* via a zip file to OGC Luis Bermudez (lbermudez AT opengeospatial.org).
+4. *Submit the documents* via a zip file to OGC Luis Bermudez (lbermudez AT opengeospatial.org) *by April 27*.
 
 == Data, Services and Templates
 
