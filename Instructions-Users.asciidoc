@@ -1,1 +1,76 @@
-=Instructions for Users
+= Instructions
+
+This document details instructions for clients/users that are interacting with data and services setup by service/data providers as part of the http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest[Geospatial to the Edge Interoperability Plugfest].
+
+== Schedule Sprint 1
+
+[width="70%"]
+[cols="30%,70%"]
+|====
+| April 20 | Data and Services are provided for Sprint 1
+| April 23-27 | Sprint 1 - Clients/Users interact with the data and services
+| April 27 | Reports submitted by clients/users to OGC
+|====
+
+== Reporting
+
+One file needs to be submitted for every source being tested. Process:
+
+1. Download the template for each source. There is a template for each source type. When downloading the template you will see the file name to be something like: *GeoEdge-Plugfest-Sprint1-GeoPackage-Vector-sourceName-orgName*. 
+
+2. Rename the template:
+
+- Replace the *sourceName* with the name of the source being tested (See table bellow for the names of the sources)
+- Replace the *orgName* with the name of your organization (see table bellow for the suggested short names)
+
+3. Perform the test and queries in the document.
+
+4. Submit via email to OGC Luis Bermudez
+
+== Data, Services and Templates
+
+The name of the sources,links and templates to be used are detailed in the table bellow.
+
+[width="100%"]
+[cols="20%,30%,50%"]
+[options="header"]
+
+|====
+| Source type | Source short name (with link) | Template used to report
+| GeoPackage_Vector | https://esri.box.com/s/q4j00xa8wi98kfhoqa0khzicfbpgy8vl[GeoPackage_Vector_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName] 
+| GeoPackage_Raster | http://tbd.com[GeoPackage-Raster_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-GeoPackageRaster-sourceName-orgName] 
+| WMS | https://externaltest.dev.geocloud.com/server/services/PuertoRicoRaster/MapServer/WMSServer?request=GetCapabilities&service=WMS[WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
+| WMS | http://mdms1-devel1.compusult.net/wes/GeopackageWMS/259?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
+| WMTS | https://externaltest.dev.geocloud.com/server/rest/services/PuertoRicoRaster/MapServer/WMTS/1.0.0/WMTSCapabilities.xml[WMTS_Pluto] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
+| WMTS | http://mdms1-devel1.compusult.net//wes/GeopackageWMTS/258/1.0.0/WMTSCapabilities.xml[WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
+|====
+
+== Organizations acting as clients/users
+
+The following organizations are listed to act as clients/users of the plugfest. Please use the acronym suggested bellow when naming the file (*orgName*).
+
+[width="70%"]
+[cols="40%,60%"]
+[options="header"]
+
+|====
+| Long Name| Acronym use for file name in *orgName*
+| AGC-ENFIRE  | AGC-ENFIRE
+| Compusult   | Compusult
+| Envitia | Envitia
+| Esri  | Esri
+| GEOINT Support DCGS-A | DCGSA
+| GeoNeo Inc. | GeoNeo
+| Image Matters LLC | ImageMatters
+| Luciad   | Luciad
+| Mission Command-Net Warrior  | MissionCommWarrior 
+| Mission Command-SitaWare HeadQuarters | MissionCommHQ
+| Naval Research Laboratory  | NRL
+| SOFWERX  | SOFWERX
+| Visual Awareness Technologies and Consulting Inc | VATC  
+|====
+
+
+== Communications
+
+If there are any issues with any test, the question should be logged to the https://github.com/opengeospatial/geoedge-plugfest/issues[issue tracker]. Participants are encouraged to https://help.github.com/articles/watching-and-unwatching-repositories/#watching-a-single-repository[watch] the repository during the sprint so they can get notified and can provide comments if a question from another participant comes up.
