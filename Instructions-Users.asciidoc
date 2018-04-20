@@ -20,12 +20,12 @@ One file needs to be submitted for every source being tested. Process:
 
 2. *Rename the template*:
 
-- Replace the *sourceName* with the name of the source being tested (See table bellow for the names of the sources).
-- Replace the *orgName* with the name of your organization (see table bellow for the suggested short names).
+- Replace the *sourceName* with the name of the source being tested (See table below for the names of the sources).
+- Replace the *orgName* with the name of your organization (see table below for the suggested short names).
 
-3. *Perform the test and queries in the document. This includes capturing screenshots and answers to the vector queries*
+3. *Perform the test and queries in the document.* This includes capturing screenshots and answers to the vector queries.
 
-4. Submit the documents via a zip file to OGC Luis Bermudez (lbermudez AT opengeospatial.org)
+4. *Submit the documents* via a zip file to OGC Luis Bermudez (lbermudez AT opengeospatial.org).
 
 == Data, Services and Templates
 
@@ -37,7 +37,7 @@ The Data and Services were provided by:
 - Naval Research Laboratory
 - Visual Awareness Technologies and Consulting Inc
 
-The name of the sources,links and templates to be used are detailed in the table bellow.
+The name of the sources, links and templates to be used are detailed in the table below.
 
 [width="100%"]
 [cols="20%,30%,50%"]
@@ -86,7 +86,7 @@ The name of the sources,links and templates to be used are detailed in the table
 
 == Organizations acting as clients/users
 
-The following organizations are listed to act as clients/users in the plugfest. Please use the acronym suggested bellow when naming the file (*orgName*).
+The following organizations are listed to act as clients/users in the Plugfest. Please use the acronym suggested below when naming the file (*orgName*).
 
 [width="70%"]
 [cols="40%,60%"]
