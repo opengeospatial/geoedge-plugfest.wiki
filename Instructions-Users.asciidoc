@@ -1,9 +1,9 @@
 = Instructions
 
-This document details instructions for clients/users that are interacting with data and services setup by service/data providers as part of the http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest[Geospatial to the Edge Interoperability Plugfest].
+This document details instructions for clients/users to report on Sprint 1 as part of http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest[Geospatial to the Edge Interoperability Plugfest]. The clients/users will provide feedback while interacting with data and services setup by service/data providers. 
 
 == Schedule Sprint 1
-
+   
 [width="70%"]
 [cols="30%,70%"]
 |====
@@ -16,18 +16,26 @@ This document details instructions for clients/users that are interacting with d
 
 One file needs to be submitted for every source being tested. Process:
 
-1. Download the template for each source. There is a template for each source type. When downloading the template you will see the file name to be something like: *GeoEdge-Plugfest-Sprint1-GeoPackage-Vector-sourceName-orgName*. 
+1. *Download the scenario template for each source.* There is a document for each source type. When downloading the document you will see the file name to be something like: *GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName*. 
 
-2. Rename the template:
+2. *Rename the template*:
 
-- Replace the *sourceName* with the name of the source being tested (See table bellow for the names of the sources)
-- Replace the *orgName* with the name of your organization (see table bellow for the suggested short names)
+- Replace the *sourceName* with the name of the source being tested (See table bellow for the names of the sources).
+- Replace the *orgName* with the name of your organization (see table bellow for the suggested short names).
 
-3. Perform the test and queries in the document.
+3. *Perform the test and queries in the document. This includes capturing screenshots and answers to the vector queries*
 
-4. Submit via email to OGC Luis Bermudez
+4. Submit the documents via a zip file to OGC Luis Bermudez (lbermudez AT opengeospatial.org)
 
 == Data, Services and Templates
+
+The Data and Services was provided by:
+
+- Esri
+- Compusult
+- GeoSolutions
+- Naval Research Laboratory
+- Visual Awareness Technologies and Consulting Inc
 
 The name of the sources,links and templates to be used are detailed in the table bellow.
 
@@ -37,17 +45,48 @@ The name of the sources,links and templates to be used are detailed in the table
 
 |====
 | Source type | Source short name (with link) | Template used to report
-| GeoPackage_Vector | https://esri.box.com/s/q4j00xa8wi98kfhoqa0khzicfbpgy8vl[GeoPackage_Vector_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName] 
-| GeoPackage_Raster | http://tbd.com[GeoPackage-Raster_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-GeoPackageRaster-sourceName-orgName] 
-| WMS | https://externaltest.dev.geocloud.com/server/services/PuertoRicoRaster/MapServer/WMSServer?request=GetCapabilities&service=WMS[WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
-| WMS | http://mdms1-devel1.compusult.net/wes/GeopackageWMS/259?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
-| WMTS | https://externaltest.dev.geocloud.com/server/rest/services/PuertoRicoRaster/MapServer/WMTS/1.0.0/WMTSCapabilities.xml[WMTS_Pluto] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
-| WMTS | http://mdms1-devel1.compusult.net//wes/GeopackageWMTS/258/1.0.0/WMTSCapabilities.xml[WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
+| GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78823[GeoPackage_Vector_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName] 
+| GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78819[GeoPackage_Vector_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName] 
+
+| GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78830[GeoPackage_Vector_Rigel] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName] 
+| GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78824[GeoPackage_Vector_Orion] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName] 
+
+
+
+
+| GeoPackage_Raster | https://portal.opengeospatial.org/files/?artifact_id=78821[GeoPackage-Raster_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S1-GeoPackageRaster-sourceName-orgName] 
+| GeoPackage_Raster | https://portal.opengeospatial.org/files/?artifact_id=78820[GeoPackage-Raster_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S1-GeoPackageRaster-sourceName-orgName] 
+
+| GeoPackage_Raster | https://portal.opengeospatial.org/files/?artifact_id=78822[GeoPackage-Raster_Orion] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S1-GeoPackageRaster-sourceName-orgName] 
+
+
+
+
+
+
+
+
+| WMS | https://externaltest.dev.geocloud.com/server/services/PuertoRicoRaster/MapServer/WMSServer?request=GetCapabilities&service=WMS[WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
+| WMS | http://mdms1-devel1.compusult.net/wes/GeopackageWMS/259?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
+
+
+
+
+| WMTS | https://externaltest.dev.geocloud.com/server/rest/services/PuertoRicoRaster/MapServer/WMTS/1.0.0/WMTSCapabilities.xml[WMTS_Pluto] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
+| WMTS | http://cloudsdi.geo-solutions.it/geoserver/geoedge/gwc/service/wmts?SERVICE=wmts&REQUEST=getcapabilities&VERSION=1.0.0[WMTS_Calypso] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
+| WMTS | http://mdms1-devel1.compusult.net//wes/GeopackageWMTS/258/1.0.0/WMTSCapabilities.xml[WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
+
+
+
+| WFS | https://externaltest.dev.geocloud.com/server/services/PuertoRicoVector/MapServer/WFSServer?request=GetCapabilities&service=WFS[WFS_Janus] | https://portal.opengeospatial.org/files/?artifact_id=78829[GeoEdgePlugfest-S1-WFS-sourceName-orgName] 
+| WFS | http://cloudsdi.geo-solutions.it/geoserver/geoedge/ows?service=wfs&version=2.0.0&request=GetCapabilities[WFS_Neptune] | https://portal.opengeospatial.org/files/?artifact_id=78829[GeoEdgePlugfest-S1-WFS-sourceName-orgName] 
+
+
 |====
 
 == Organizations acting as clients/users
 
-The following organizations are listed to act as clients/users of the plugfest. Please use the acronym suggested bellow when naming the file (*orgName*).
+The following organizations are listed to act as clients/users in the plugfest. Please use the acronym suggested bellow when naming the file (*orgName*).
 
 [width="70%"]
 [cols="40%,60%"]
@@ -64,6 +103,7 @@ The following organizations are listed to act as clients/users of the plugfest. 
 | Image Matters LLC | ImageMatters
 | Luciad   | Luciad
 | Mission Command-Net Warrior  | MissionCommWarrior 
+| Mission Command-ATOM Server | MissionAtom
 | Mission Command-SitaWare HeadQuarters | MissionCommHQ
 | Naval Research Laboratory  | NRL
 | SOFWERX  | SOFWERX
