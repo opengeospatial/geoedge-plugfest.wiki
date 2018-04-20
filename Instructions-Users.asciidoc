@@ -44,7 +44,7 @@ The name of the sources,links and templates to be used are detailed in the table
 [options="header"]
 
 |====
-| Source type | Source short name (with link) | Template used to report
+| Source type | Source short name (with link) | Template to provide feedback for Sprint 1
 | GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78823[GeoPackage_Vector_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName] 
 | GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78819[GeoPackage_Vector_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S1-GeoPackageVector-sourceName-orgName] 
 
