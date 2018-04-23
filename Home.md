@@ -4,8 +4,9 @@ This wiki will provide information about the data and scenarios to be used by th
 
 The list of participants is available as a [matrix of data providers and clients](https://portal.opengeospatial.org/files/?artifact_id=77888).
 
-The scenarios are detailed in a spreadsheet [here](https://portal.opengeospatial.org/files/?artifact_id=77887).
+The scenarios are detailed in the [Instructions for Users](https://github.com/opengeospatial/geoedge-plugfest/wiki/Instructions-Users) page.
 
-Internal Links:
+Important Links:
 - [Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Data)
-- [Scenario and Testing](https://github.com/opengeospatial/geoedge-plugfest/wiki/Scenarios-and-Testing)
+- [Service and Data Providers Guidelines and Testing](https://github.com/opengeospatial/geoedge-plugfest/wiki/Scenarios-and-Testing)
+- [Instructions for Data and Service consumers](https://github.com/opengeospatial/geoedge-plugfest/wiki/Instructions-Users)
