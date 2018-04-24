@@ -67,7 +67,8 @@ The name of the sources, links and templates to be used are detailed in the tabl
 
 
 | WMS | https://externaltest.dev.geocloud.com/server/services/PuertoRicoRaster/MapServer/WMSServer?request=GetCapabilities&service=WMS[WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
-| WMS | http://mdms1-devel1.compusult.net/wes/GeopackageWMS/259?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
+
+| WMS | http://mdms1-devel1.compusult.net/wes/GeopackageWMS/259?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S1-WMS-sourceName-orgName] Note: This server is based on the vector data
 
 
 
