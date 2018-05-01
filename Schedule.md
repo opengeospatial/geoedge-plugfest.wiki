@@ -5,6 +5,7 @@
 * **April 16, 2018 - Information about Data and Servers is provided to OGC**
 * April 20, 2018 - Data and Servers ready for Sprint 1 - OGC will provide the links
 * April 23 - 27, 2018 - Sprint 1 (Clients testing and documenting the scenario/criteria spreadsheets)
+* April 30 - May 14 - Review of results
 * May 25, 2018 - Interim call
 * June 22, 2018 - Interim call
 * July 16, 2018 - Information about Data and Servers is provided to OGC**
