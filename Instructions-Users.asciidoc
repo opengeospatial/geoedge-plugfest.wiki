@@ -68,14 +68,14 @@ The name of the sources, links and templates to be used are detailed in the tabl
 
 | WMS | https://externaltest.dev.geocloud.com/server/services/PuertoRicoRaster/MapServer/WMSServer?request=GetCapabilities&service=WMS[WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S1-WMS-sourceName-orgName] 
 
-| WMS | http://mdms1-devel1.compusult.net/wes/GeopackageWMS/259?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S1-WMS-sourceName-orgName] Note: This server is based on the vector data
+| WMS | http://mdms1-devel1.compusult.net/wes/GeopackageWMS/18?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S1-WMS-sourceName-orgName] Note: This server is based on the vector data
 
 
 
 
 | WMTS | https://externaltest.dev.geocloud.com/server/rest/services/PuertoRicoRaster/MapServer/WMTS/1.0.0/WMTSCapabilities.xml[WMTS_Pluto] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
 | WMTS | http://cloudsdi.geo-solutions.it/geoserver/geoedge/gwc/service/wmts?SERVICE=wmts&REQUEST=getcapabilities&VERSION=1.0.0[WMTS_Calypso] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
-| WMTS | http://mdms1-devel1.compusult.net//wes/GeopackageWMTS/258/1.0.0/WMTSCapabilities.xml[WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
+| WMTS | http://mdms1-devel1.compusult.net//wes/GeopackageWMTS/19/1.0.0/WMTSCapabilities.xml[WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S1-WMTS-sourceName-orgName] 
 
 
 
