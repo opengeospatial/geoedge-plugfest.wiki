@@ -96,6 +96,7 @@ The following organizations are listed to act as clients/users in the Plugfest. 
 |====
 | Long Name| Acronym use for file name in *orgName*
 | AGC-ENFIRE  | AGC-ENFIRE
+| Applied Research Laboratories - U Texas at Austin | ARL |
 | Compusult   | Compusult
 | Envitia | Envitia
 | Esri  | Esri
@@ -107,6 +108,7 @@ The following organizations are listed to act as clients/users in the Plugfest. 
 | Mission Command-ATOM Server | MissionAtom
 | Mission Command-SitaWare HeadQuarters | MissionCommHQ
 | Naval Research Laboratory  | NRL
+|Safe Software Inc | Safe
 | SOFWERX  | SOFWERX
 | Visual Awareness Technologies and Consulting Inc | VATC  
 |====
