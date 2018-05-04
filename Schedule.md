@@ -9,7 +9,7 @@
 * **April 30 - July 16 - Discussions in GitHub issue tracker**
 * July 16 - Information about Data and Servers is provided to OGC
 * July 20 - Data and Servers ready for Sprint 2 - OGC will provide the links
-* July 23 - Aug 2, 2018 - Sprint 2 (Clients testing and documenting the scenario/criteria spreadsheets)
+* July 23 - Aug 2 - Sprint 2 (Clients testing and documenting the scenario/criteria spreadsheets)
 * Aug 3 - Aug 17 - Review Results and draft report
 * Aug 17 - Aug 22 - Participants review final draft of report
 * Aug 22 - Aug 31 - Update report  
