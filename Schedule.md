@@ -5,7 +5,7 @@
 * April 16, 2018 - Information about Data and Servers is provided to OGC
 * April 20, 2018 - Data and Servers ready for Sprint 1 - OGC will provide the links
 * April 23 - 27, 2018 - Sprint 1 (Clients testing and documenting the scenario/criteria spreadsheets)
-* **April 30 - May 14 - OGC - compilation of results**
+* **April 30 - May 11 - OGC - compilation of results**
 * **April 30 - July 16 - Discussions in GitHub issue tracker**
 * July 16, 2018 - Information about Data and Servers is provided to OGC
 * July 20, 2018 - Data and Servers ready for Sprint 2 - OGC will provide the links
