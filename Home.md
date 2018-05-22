@@ -4,9 +4,7 @@ This wiki will provide information about the data and scenarios to be used by th
 
 Results of Sprint 1 are available [here](https://github.com/opengeospatial/geoedge-plugfest/wiki/Results-Sprint-1).
 
-The list of participants is available as a [matrix of data providers and clients](https://portal.opengeospatial.org/files/?artifact_id=77888).
-
-The scenarios are detailed in the [Instructions for Users](https://github.com/opengeospatial/geoedge-plugfest/wiki/Instructions-Users) page.
+The data, services and scenarios use in Sprint 1 are detailed [here](https://github.com/opengeospatial/geoedge-plugfest/wiki/Data-and-Services-for-Sprint-1---Instructions-for-Consumers).
 
 Important Links:
 - [Results Sprint 1](https://github.com/opengeospatial/geoedge-plugfest/wiki/Results-Sprint-1)
