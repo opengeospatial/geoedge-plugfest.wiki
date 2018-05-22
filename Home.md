@@ -10,4 +10,4 @@ Important Links:
 - [Results Sprint 1](https://github.com/opengeospatial/geoedge-plugfest/wiki/Results-Sprint-1)
 - [Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Data)
 - [Service and Data Providers Guidelines and Testing](https://github.com/opengeospatial/geoedge-plugfest/wiki/Scenarios-and-Testing)
-- [Instructions for Data and Service consumers](https://github.com/opengeospatial/geoedge-plugfest/wiki/Data-and-Services-for-Sprint-1---Instructions-for-Consumers)
+- [Instructions for Data and Service Consumers](https://github.com/opengeospatial/geoedge-plugfest/wiki/Data-and-Services-for-Sprint-1---Instructions-for-Consumers)
