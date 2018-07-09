@@ -1,17 +1,8 @@
 = Instructions
 
-This document details instructions for clients/users to report on Sprint 1 and 2 as part of http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest[Geospatial to the Edge Interoperability Plugfest]. The clients/users will provide feedback while interacting with data and services setup by service/data providers. 
+This document details instructions for clients/users to report on Sprint 1 as part of http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest[Geospatial to the Edge Interoperability Plugfest]. The clients/users will provide feedback while interacting with data and services setup by service/data providers. 
 
 
-== Schedule Sprint 2
-   
-[width="70%"]
-[cols="30%,70%"]
-|====
-| July 16 | Data and Services are provided for Sprint 2
-| July 20 | OGC Provides Links for services and data to client participants
-| July 23 - Aug 2 | Sprint 2 - Clients/Users interact with the data and services
-|====
 
 == Schedule Sprint 1
    
@@ -23,7 +14,7 @@ This document details instructions for clients/users to report on Sprint 1 and 2
 | April 27 | Reports submitted by clients/users to OGC
 |====
 
-Complete schedule [here](https://github.com/opengeospatial/geoedge-plugfest/wiki/Schedule).
+Complete schedule https://github.com/opengeospatial/geoedge-plugfest/wiki/Schedule[here].
 
 == Reporting
 
