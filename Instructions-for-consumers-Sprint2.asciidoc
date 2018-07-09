@@ -48,43 +48,37 @@ The name of the sources, links and templates to be used are detailed in the tabl
 [options="header"]
 
 |====
-| Source type | Source short name (with link) | Template to provide feedback
-| GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78823[GeoPackage_Vector_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
-| GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78819[GeoPackage_Vector_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
+| Source type | Source short name | Template to provide feedback
+| GeoPackage_Vector | [GeoPackage_Vector_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
+| GeoPackage_Vector | [GeoPackage_Vector_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
 
-| GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78830[GeoPackage_Vector_Rigel] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
-| GeoPackage_Vector | https://portal.opengeospatial.org/files/?artifact_id=78824[GeoPackage_Vector_Orion] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
-
-
-
-
-| GeoPackage_Raster | https://portal.opengeospatial.org/files/?artifact_id=78821[GeoPackage-Raster_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
-| GeoPackage_Raster | https://portal.opengeospatial.org/files/?artifact_id=78820[GeoPackage-Raster_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
-
-| GeoPackage_Raster | https://portal.opengeospatial.org/files/?artifact_id=78822[GeoPackage-Raster_Orion] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
+| GeoPackage_Vector | [GeoPackage_Vector_Rigel] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
+| GeoPackage_Vector | [GeoPackage_Vector_Orion] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
 
 
 
 
+| GeoPackage_Raster | [GeoPackage-Raster_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
+| GeoPackage_Raster | [GeoPackage-Raster_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
+
+| GeoPackage_Raster | [GeoPackage-Raster_Orion] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
+
+
+| WMS | [WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S2-WMS-sourceName-orgName] 
+
+| WMS | [WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S2-WMS-sourceName-orgName]
 
 
 
 
-| WMS | https://externaltest.dev.geocloud.com/server/services/PuertoRicoRaster/MapServer/WMSServer?request=GetCapabilities&service=WMS[WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S2-WMS-sourceName-orgName] 
-
-| WMS | http://mdms1-devel1.compusult.net/wes/GeopackageWMS/18?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S2-WMS-sourceName-orgName] Note: This server is based on the vector data
-
-
-
-
-| WMTS | https://externaltest.dev.geocloud.com/server/rest/services/PuertoRicoRaster/MapServer/WMTS/1.0.0/WMTSCapabilities.xml[WMTS_Pluto] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
-| WMTS | http://cloudsdi.geo-solutions.it/geoserver/geoedge/gwc/service/wmts?SERVICE=wmts&REQUEST=getcapabilities&VERSION=1.0.0[WMTS_Calypso] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
-| WMTS | http://mdms1-devel1.compusult.net//wes/GeopackageWMTS/19/1.0.0/WMTSCapabilities.xml[WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
+| WMTS | [WMTS_Pluto] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
+| WMTS | [WMTS_Calypso] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
+| WMTS | [WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
 
 
 
-| WFS | https://externaltest.dev.geocloud.com/server/services/PuertoRicoVector/MapServer/WFSServer?request=GetCapabilities&service=WFS[WFS_Janus] | https://portal.opengeospatial.org/files/?artifact_id=78829[GeoEdgePlugfest-S2-WFS-sourceName-orgName] 
-| WFS | http://cloudsdi.geo-solutions.it/geoserver/geoedge/ows?service=wfs&version=2.0.0&request=GetCapabilities[WFS_Neptune] | https://portal.opengeospatial.org/files/?artifact_id=78829[GeoEdgePlugfest-S2-WFS-sourceName-orgName] 
+| WFS | [WFS_Janus] | https://portal.opengeospatial.org/files/?artifact_id=78829[GeoEdgePlugfest-S2-WFS-sourceName-orgName] 
+| WFS | [WFS_Neptune] | https://portal.opengeospatial.org/files/?artifact_id=78829[GeoEdgePlugfest-S2-WFS-sourceName-orgName] 
 
 
 |====
