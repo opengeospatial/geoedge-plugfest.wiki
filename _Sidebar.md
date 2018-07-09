@@ -3,9 +3,11 @@
 * Sprint 2
    * [Instructions for Data and Service providers](Instructions-to-Providers)
    * [Available Data and Services and Instructions for Users](Instructions-for-consumers-Sprint2)
+   * [Filtering Results of Sprint 1](Filtering-Issues)
 * Sprint 1
    * [Data and Services](Instructions-for-consumers-Sprint1)
    * [Sprint 1 Results](https://github.com/opengeospatial/geoedge-plugfest/wiki/Results-Sprint-1)
+   * [Filtering Results of Sprint 1](Filtering-Issues)
 * [Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Data)
   * [Vector Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Vector-Data)
   * [Raster Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Raster-Data) 
