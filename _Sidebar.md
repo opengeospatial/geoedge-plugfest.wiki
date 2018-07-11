@@ -1,11 +1,10 @@
 * [Home](https://github.com/opengeospatial/geoedge-plugfest/wiki)
 * [Schedule](Schedule)
 * Sprint 2
-   * [Instructions for Data and Service providers](Instructions-to-Providers)
-   * [Available Data and Services and Instructions for Users](Instructions-for-consumers-Sprint2)
-   * [Filtering Results of Sprint 1](Filtering-Issues)
+   * [Instructions for Data and Service Providers](Instructions-to-Providers)
+   * [Instructions for Users and Data Information](Instructions-for-Consumers-Sprint-2)
 * Sprint 1
-   * [Data and Services](Instructions-for-consumers-Sprint1)
+   * [Data and Services](Instructions-for-Consumers-Sprint-1)
    * [Sprint 1 Results](https://github.com/opengeospatial/geoedge-plugfest/wiki/Results-Sprint-1)
    * [Filtering Results of Sprint 1](Filtering-Issues)
 * [Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Data)
