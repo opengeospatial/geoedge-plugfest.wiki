@@ -93,7 +93,6 @@ The following organizations are listed to act as clients/users in the Plugfest. 
 
 |====
 | Long Name| Acronym use for file name in *orgName*
-| AGC-ENFIRE  | AGC-ENFIRE
 | Graham Stewart | GS (Before ARL) 
 | Compusult   | Compusult
 | Envitia | Envitia
