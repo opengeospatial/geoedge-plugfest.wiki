@@ -37,9 +37,12 @@ The Data and Services are expected to be provided by:
 
 - Esri
 - Compusult
+- GeoSolutions
+- NRL
 - Visual Awareness Technologies and Consulting Inc
 
 The name of the sources, links and templates to be used are detailed in the table below.
+Note: If there is no link in the source column, it means the data/service is not yet available.
 
 [width="100%"]
 [cols="40%,60%"]
