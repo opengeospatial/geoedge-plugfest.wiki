@@ -63,7 +63,7 @@ Note: If there is no link in the source column, it means the data/service is not
 | [WMTS_Calypso] | https://portal.opengeospatial.org/files/?artifact_id=80152[GeoEdgePlugfest-S2-WMTS-sourceName-orgName.doc]
 | https://wes-online.compusult.net/wes/GeopackageWMTS/665/1.0.0/WMTSCapabilities.xml[WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=80152[GeoEdgePlugfest-S2-WMTS-sourceName-orgName.doc]
 | https://externaltest.dev.geocloud.com/server/services/PuertoRicoVector/MapServer/WFSServer?request=GetCapabilities&service=WFS[WFS_Janus] | https://portal.opengeospatial.org/files/?artifact_id=80151[GeoEdgePlugfest-S2-WFS-sourceName-orgName.doc]
-| http://cloudsdi.geo-solutions.it/geoserver/geoedge/ows[WFS_Neptune] | https://portal.opengeospatial.org/files/?artifact_id=80151[GeoEdgePlugfest-S2-WFS-sourceName-orgName.doc]
+| http://cloudsdi.geo-solutions.it/geoserver/geoedge/ows?request=GetCapabilities&service=WFS[WFS_Neptune] | https://portal.opengeospatial.org/files/?artifact_id=80151[GeoEdgePlugfest-S2-WFS-sourceName-orgName.doc]
 
 |====
 
