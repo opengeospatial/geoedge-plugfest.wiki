@@ -2,14 +2,15 @@
 * [Schedule](Schedule)
 * Sprint 2
    * [Instructions for Data and Service Providers](Instructions-to-Providers)
-   * [Instructions for Users and Data Information](Instructions-for-Consumers-Sprint-2)
+   * [Instructions for Users / Clients](Instructions-for-Consumers-Sprint-2)
+   * [Sprint 2 Results](https://github.com/opengeospatial/geoedge-plugfest/wiki/Results-Sprint-2)
 * Sprint 1
    * [Data and Services](Instructions-for-Consumers-Sprint-1)
    * [Sprint 1 Results](https://github.com/opengeospatial/geoedge-plugfest/wiki/Results-Sprint-1)
    * [Filtering Results of Sprint 1](Filtering-Issues)
 * [Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Data)
   * [Vector Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Vector-Data)
-  * [Raster Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Raster-Data) 
+  * [Raster Data](https://github.com/opengeospatial/geoedge-plugfest/wiki/Raster-Data)
 * [Scenario and Testing](https://github.com/opengeospatial/geoedge-plugfest/wiki/Scenarios-and-Testing)
 * [Profiles Specifications](https://github.com/opengeospatial/geoedge-plugfest/wiki/Profiles)
 * [Meetings](meetings)
