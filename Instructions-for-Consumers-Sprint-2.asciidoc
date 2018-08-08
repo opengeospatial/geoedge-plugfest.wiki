@@ -29,7 +29,7 @@ One file needs to be submitted for every source being tested. Process:
 
 3. *Perform the test and queries in the document.* This includes capturing screenshots and answers to the vector queries.
 
-4. *Submit the documents* via a zip file to OGC Luis Bermudez (lbermudez AT opengeospatial.org) *by April 27*.
+4. *Submit the documents* via a zip file to OGC Luis Bermudez (lbermudez AT opengeospatial.org) *by August 2nd*.
 
 == Data, Services and Templates
 
@@ -38,48 +38,32 @@ The Data and Services are expected to be provided by:
 - Esri
 - Compusult
 - GeoSolutions
-- Naval Research Laboratory
+- NRL
 - Visual Awareness Technologies and Consulting Inc
 
 The name of the sources, links and templates to be used are detailed in the table below.
+Note: If there is no link in the source column, it means the data/service is not yet available.
 
 [width="100%"]
-[cols="25%,30%,45%"]
+[cols="40%,60%"]
 [options="header"]
 
 |====
-| Source type | Source short name | Template to provide feedback
-| GeoPackage_Vector | [GeoPackage_Vector_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
-| GeoPackage_Vector | [GeoPackage_Vector_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
-
-| GeoPackage_Vector | [GeoPackage_Vector_Rigel] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
-| GeoPackage_Vector | [GeoPackage_Vector_Orion] | https://portal.opengeospatial.org/files/?artifact_id=78808[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName] 
-
-
-
-
-| GeoPackage_Raster | [GeoPackage-Raster_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
-| GeoPackage_Raster | [GeoPackage-Raster_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
-
-| GeoPackage_Raster | [GeoPackage-Raster_Orion] | https://portal.opengeospatial.org/files/?artifact_id=78828[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName] 
-
-
-| WMS | [WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S2-WMS-sourceName-orgName] 
-
-| WMS | [WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=78806[GeoEdgePlugfest-S2-WMS-sourceName-orgName]
-
-
-
-
-| WMTS | [WMTS_Pluto] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
-| WMTS | [WMTS_Calypso] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
-| WMTS | [WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=78807[GeoEdgePlugfest-S2-WMTS-sourceName-orgName] 
-
-
-
-| WFS | [WFS_Janus] | https://portal.opengeospatial.org/files/?artifact_id=78829[GeoEdgePlugfest-S2-WFS-sourceName-orgName] 
-| WFS | [WFS_Neptune] | https://portal.opengeospatial.org/files/?artifact_id=78829[GeoEdgePlugfest-S2-WFS-sourceName-orgName] 
-
+| Source type & Source short name | Template to provide feedback
+| https://portal.opengeospatial.org/files/?artifact_id=80149[GeoPackage_Vector_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=80155[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName.doc]
+| https://hawk.compusult.net/ogc/PR_GGDM_3.0_Profile_File_Geodatabase.gpkg[GeoPackage_Vector_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=80155[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName.doc]
+| [GeoPackage_Vector_Rigel] | https://portal.opengeospatial.org/files/?artifact_id=80155[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName.doc]
+| https://vatcinc-my.sharepoint.com/:u:/p/gjohnson/EQQH-HBsfjVEjZ8G_7Oh2goBFWtI7nOklduRJYWDraO3Gw?e=nWlA4p[GeoPackage_Vector_Orion] | https://portal.opengeospatial.org/files/?artifact_id=80155[GeoEdgePlugfest-S2-GeoPackageVector-sourceName-orgName.doc]
+| https://portal.opengeospatial.org/files/?artifact_id=80148[GeoPackage-Raster_Apollo] | https://portal.opengeospatial.org/files/?artifact_id=80154[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName.doc]
+| https://hawk.compusult.net/ogc/sentinel2a_peurto_rico_tci.gpkg[GeoPackage-Raster_Jupiter] | https://portal.opengeospatial.org/files/?artifact_id=80154[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName.doc]
+| https://vatcinc-my.sharepoint.com/:u:/p/gjohnson/EQQH-HBsfjVEjZ8G_7Oh2goBFWtI7nOklduRJYWDraO3Gw?e=nWlA4p[GeoPackage-Raster_Orion] | https://portal.opengeospatial.org/files/?artifact_id=80154[GeoEdgePlugfest-S2-GeoPackageRaster-sourceName-orgName.doc]
+| https://externaltest.dev.geocloud.com/server/services/PuertoRicoVectorRaster/MapServer/WMSServer[WMS_Mercury] | https://portal.opengeospatial.org/files/?artifact_id=80153[GeoEdgePlugfest-S2-WMS-sourceName-orgName.doc]
+| https://wes-online.compusult.net/wes/GeopackageWMS/665?request=GetCapabilities[WMS_Mars] | https://portal.opengeospatial.org/files/?artifact_id=80153[GeoEdgePlugfest-S2-WMS-sourceName-orgName.doc]
+| https://externaltest.dev.geocloud.com/server/rest/services/PuertoRicoRaster/MapServer/WMTS/1.0.0/WMTSCapabilities.xml[WMTS_Pluto] | https://portal.opengeospatial.org/files/?artifact_id=80152[GeoEdgePlugfest-S2-WMTS-sourceName-orgName.doc]
+| [WMTS_Calypso] | https://portal.opengeospatial.org/files/?artifact_id=80152[GeoEdgePlugfest-S2-WMTS-sourceName-orgName.doc]
+| https://wes-online.compusult.net/wes/GeopackageWMTS/665/1.0.0/WMTSCapabilities.xml[WMTS_Oberon] | https://portal.opengeospatial.org/files/?artifact_id=80152[GeoEdgePlugfest-S2-WMTS-sourceName-orgName.doc]
+| https://externaltest.dev.geocloud.com/server/services/PuertoRicoVector/MapServer/WFSServer?request=GetCapabilities&service=WFS[WFS_Janus] | https://portal.opengeospatial.org/files/?artifact_id=80151[GeoEdgePlugfest-S2-WFS-sourceName-orgName.doc]
+| http://cloudsdi.geo-solutions.it/geoserver/geoedge/ows?request=GetCapabilities&service=WFS[WFS_Neptune] | https://portal.opengeospatial.org/files/?artifact_id=80151[GeoEdgePlugfest-S2-WFS-sourceName-orgName.doc]
 
 |====
 
@@ -93,7 +77,6 @@ The following organizations are listed to act as clients/users in the Plugfest. 
 
 |====
 | Long Name| Acronym use for file name in *orgName*
-| AGC-ENFIRE  | AGC-ENFIRE
 | Graham Stewart | GS (Before ARL) 
 | Compusult   | Compusult
 | Envitia | Envitia
@@ -106,7 +89,7 @@ The following organizations are listed to act as clients/users in the Plugfest. 
 | Mission Command-ATOM Server | MissionAtom
 | Mission Command-SitaWare HeadQuarters | MissionCommHQ
 | Naval Research Laboratory  | NRL
-|Safe Software Inc | Safe
+| Safe Software Inc | Safe
 | SOFWERX  | SOFWERX
 | Visual Awareness Technologies and Consulting Inc | VATC  
 |====
